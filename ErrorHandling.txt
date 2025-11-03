@@ -1,0 +1,41 @@
+What is an error?
+    --An error is something that breaks your code when js not understand or cannot compile.
+
+Example:
+    Syntax error : --> let a=;
+    console.log(a);
+
+    //It would lead to reference error.
+
+Types of array:
+1.Syntax error.
+2.Reference error.
+3.Type error.
+4.Range error.
+5.Custom error and soo on...
+
+To overcome this errors ..we have error handling method ...
+we would use some methods of code to handle these errors:
+
+The try ....catch block:
+    These functions are used to  handle the error Safely without breaking the code.
+
+try
+{
+    let num=10/0;
+    let result=x+5;  //Reference error.
+    console.log(result)
+}
+catch (Error name)
+{
+    console.log("Error caught:",error.message);
+}
+
+finally block is used to display some messages to the console:
+finally{
+
+    console.log("finally block execution!!")
+}
+
+You can make your custom error with the help of throw keyword:
+

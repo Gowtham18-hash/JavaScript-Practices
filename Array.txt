@@ -1,0 +1,36 @@
+ARRAYS:
+        --Collection of similar datatypes:
+        --Index starting from 0 and reversing the index starting from -1 at the end of Arrays
+        --can store multiple datatypes 
+        --arrays are mutable(Changeable)
+        --Have many inbuild methods to modify
+Syntax:
+  type arrayName=[1,2,3,4,5]
+  --we can create an array using  the constructor function:
+Syntax:
+const nums = new Array[1,2,3,4,5,6]
+
+Example:
+ const papers=['tamil','english','maths','science','social']
+ //displaying all elements:
+  for(paper of papers){
+    console.log(paper)
+  }
+
+Modifying the array elements using inbuilt methods of js:
+ 1.push -> adds elements to the last of array  
+ 2.pop  ->delete elements in the last 
+ 3.shift ->delete the element in the first
+ 4.unshift -> add elements in the first
+
+ 5.indexOf(element of an array) method used to print the index of the element 
+        and if we given the data ehich dont exist ..the compiler return -1;
+ 6.includes(data) methods used to return  true if the data found in the array else return false
+ 
+ 7.slice() used to copy the range of elements and it won't affect the original array
+ 8.Splice() used to modify the elements ,return the deleted elements and it will affect the original array
+        ==>Syntax
+             Splice(starting index , number of elements to be deleted , replacing elements)
+
+             we can delete an element , add an element , edit an elements using Splice() method
+             we can add elements wherever we want with the help of splice() method

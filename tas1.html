@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input id="inputBox" onkeyup="output()">
+    <h1 id="result"></h1>
+    <!-- <button onclick="output()">btn</button> -->
+</body>
+
+</html>
+<script>
+    var input = document.getElementById("inputBox")
+    var content = document.getElementById("result")
+
+
+
+    function output() {
+        
+        content.textContent = input.value
+
+    }
+</script>

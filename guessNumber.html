@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuessNumber</title>
+</head>
+<body>
+    <h1>Guess the number</h1>
+    <input id="guessnumber">
+    <button onclick="guessCheck()">Check</button>
+    <p id="rightResult">You are right/wrong</p>
+    <p id="score"></p>
+</body>
+</html>
+<script>
+    // Getting the input and paragraph
+    var guessNumber=document.getElementById("guessnumber")
+     var output1=document.getElementById("rightResult")
+     var score=document.getElementById("score")
+    var randomNumber=Math.floor(Math.random()*10)
+   
+    // var output2=document.getElementById("wrongResult")
+    var printRight=output1.textContent
+    var scoretext=10
+    function guessCheck(){
+        
+        var checknumber=guessNumber.value
+        if(checknumber==randomNumber){
+
+            output1.textContent=" You are right"
+        }else{
+            scoretext=scoretext-1
+            score.textContent=scoretext
+            output1.textContent="You are wrong"
+        }
+    }
+</script>

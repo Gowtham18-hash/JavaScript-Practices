@@ -1,0 +1,33 @@
+what is loop?
+  ->repeating types of statements again and again 
+
+types:
+->1.for(initialization;condition;increment/decrement){
+            body of loops
+    }
+
+    const array=['int','const','float','double','long']
+    for(index in array){
+        statements of array
+    }
+
+    const array=['int','const','float','double','long']
+    for(index of array){
+        statements of array
+    }
+
+->2.while loop
+    initialization;
+    while(condition){
+        statement ;
+        increment or decrement
+    }
+
+->3.Do-while
+    initialization;
+    do{
+        statements
+    }while(condtion)
+    
+    
+    

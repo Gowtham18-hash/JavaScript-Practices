@@ -1,0 +1,18 @@
+Set:
+    set is collection of unique values - no duplicate allowed.
+    It can store any type of data
+
+Syntax:
+   const numbers=new Set([1,2,3,4,5])
+   console.log(numbers)
+
+Set methods:
+ 1.add(value)       add value to the last
+
+ 2.delete(value)    delete value at last
+
+ 3.has(value)       check the value existence
+
+ 4.clear()          remove all values in the set
+        
+ 5.size           returns the size of set , size is not a function it is like a commmand.

@@ -1,0 +1,38 @@
+FUNCTION IN javaScript
+
+-->funtions are block of codes that are used to perform some tasks
+-->funtions are executed whenever they are called by passing arguments to them
+
+
+Types of funtions
+    -->Anonymous functions   -  without name
+    -->Regular funtions      -  ordinary funtion (which contains no parameters)
+    -->Arrow funtions        -  single line funtions
+    -->Callback functions    -  callback another functions
+    -->higher order funtions -  return another funtion 
+
+Syntax:
+  funtion funtion_name(parameters){
+    statements of the functions
+  }
+  funtion_name(arguments)
+
+Anonymous function :
+    -->the function dont have any name for the function but we can sent the parameters
+    -->we store the function in a variable and we can call the funtion by the variable name
+Syntax:
+  function (a ,b){
+    return a+b;
+  }
+
+  Regular funtion :
+      -->the funtion is normal funtion like we used to perform in javaScript
+
+Syntax:
+  function functionName(parameters){
+    statments of the funtions
+  }
+  function call;
+
+Arrow function :
+    -->we define the function into single line with or without parameters is uses arrow keyword to define(=>)

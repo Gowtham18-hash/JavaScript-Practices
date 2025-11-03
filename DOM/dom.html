@@ -1,0 +1,51 @@
+<!-- <html>
+<head>
+  <title>Change Single Paragraph</title>
+</head>
+
+<style>
+  #text{
+    color: black;
+    font-size: xx-large;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid black;
+    background: white;
+    margin-left:30%;
+    margin-right: 30%;
+    margin-top: 50px;
+  }
+  #text:hover
+  {
+    color: white;
+    background-color: black ;
+  }
+</style>
+
+<body>
+  <button id="text" onclick="hover()">Orginal Content</button>
+</body>
+</html>
+
+<script>
+  function hover()
+  {
+    let text = document.getElementById("text");
+    text.innerText="Changed Content"
+  }
+</script> -->
+
+<button id="btn">Click Me</button>
+
+<script>
+let button = document.getElementById("btn");
+
+button.addEventListener("click", function() {
+  alert("Hello from Event Listener!");
+});
+
+// You can add multiple listeners without overwriting
+button.addEventListener("click", function() {
+  console.log("Another function runs too!");
+});
+</script>

@@ -1,0 +1,32 @@
+Control statement are used to control the loops and functions
+
+break , continue , return are the main control statement used in javaScript
+
+
+//break statement
+for(let i=0;i<=10;i++){
+    if(i==5){
+        break;
+    }
+    console.log(i)
+}
+
+
+//Continue statement
+for(let i=0;i<=10;i++){
+    if(i==5){
+        continue;
+    }
+    console.log(i)
+}
+
+//return statement
+
+stops the funtion and return the value
+
+funtion name(parameter){
+    statement
+    return
+}
+
+

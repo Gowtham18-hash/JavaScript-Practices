@@ -1,0 +1,26 @@
+JSON : (JAVASCRIPT OBJECT NOTATION)
+
+    --jason is a lightweight data format used to store and exchange the data.
+    --It is easy to read for human and parse for machines
+
+👉 JAVASCRIPT objects vs JSON :
+
+    The look similat but json is  a format of STRINGS, while javascript objects are actual objects.
+
+👉JSON (as a string format)
+{
+    " name ": " Alice",
+    " age ": 21,
+    " batch ": " java",
+    " time ": "eight thirty batch"
+}
+
+    --Keys and values are should be in double quotation and You cannot pass the  funtions , comments , or undefined values.
+    --You can pass numbers , strings , booleans.
+
+CONVERSION:
+    --OBJECTS TO JSON FORMAT: JSON.stringify(objectName)
+
+    --JSON FORMAT TO OBJECTS: JSON.parse(jsonStringName)
+
+Fetching data from API using json:

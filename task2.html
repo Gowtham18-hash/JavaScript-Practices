@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    h1{
+        border: 2px solid black;
+        padding: 10px;
+        margin: 50px;
+    }
+</style>
+<body>
+    <button onclick="add()" style="padding: 10px;">Add</button>
+    <div id="hello"></div>
+</body>
+</html>
+<script>
+    div=document.getElementById("hello")
+    function add(){
+        var divtag=document.createElement("div")
+        var h1tag=document.createElement("h1")
+        h1tag.textContent="Hello"
+        divtag.append(h1tag)
+        div.append(h1tag)
+    }
+</script>

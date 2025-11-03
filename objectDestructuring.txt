@@ -1,0 +1,19 @@
+Object destructuring :
+    ->object destructuring is a method which is used to assign the collection values into single variable:
+Example:
+     const cars=["audi",'kia','bmw'];
+     let car1=cars[0]
+
+     let {car1,car2,car3}=cars //this is called object destructuring
+     
+
+     Rest operator:
+     (...variableName) //three dots are used to store the rest of elements in the array to a single variable
+     it will happen when we use the values as variables
+       Example:
+     const foods={'whiteRice','carrot','dates'}
+     const fruits={'apple','orange',...foods}
+     
+     Spread operator:
+     (...) //it is used to store the values of one array to another value and we can pass it as variable name in another array
+   

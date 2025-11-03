@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input id="input" type="text">
+   
+   <button id="btn">addItems</button>
+   <button id="butn">removeItems</button>
+
+   <ul id="list">
+
+   </ul>
+</body>
+
+
+</html>
+
+<script>
+    let content=document.getElementById("input");
+    let button=document.getElementById("btn");
+    let list=document.getElementById("list");
+
+    
+        button.addEventListener("click",()=>
+    {
+        let li=document.createElement("li");
+        li.textContent=content.value;
+        list.appendChild(li);
+
+        content.value="";
+    })
+
+
+    let butn=document.getElementById("butn");
+    butn.addEventListener("click",()=>{
+        list.remove(li);
+    })
+    
+   
+</script>

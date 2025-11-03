@@ -1,0 +1,144 @@
+🔹 What is a Promise in JS?
+
+A Promise in JavaScript is an object that represents 
+the result of an asynchronous operation.
+It can be in one of 3 states:
+
+Pending → still working
+
+Fulfilled → success (resolved)
+
+Rejected → failure (error)
+
+👉 Think of it like: “A promise is a guarantee of a future value.”
+
+🔹 Why use Promises?
+
+Handles async tasks like fetching data, file loading, timers, API calls.
+
+Avoids “callback hell” (nested callbacks).
+
+Makes async code cleaner with .then, .catch.
+
+Use .then() for success, .catch() for errors, .finally() for cleanup.
+
+The fetch() API returns a Promise.
+👉 If the request works → resolve (we get data).
+👉 If it fails → reject (error).
+
+// Example: Fetching user data
+fetch("https://jsonplaceholder.typicode.com/users/1")
+  .then(response => response.json())   // convert response to JSON
+  .then(user => {
+    console.log("User name:", user.name);  // access property
+  })
+  .catch(error => {
+    console.error("Error fetching user:", error);
+  })
+  .finally(() => {
+    console.log("Request finished ✅");
+  });
+
+🔹 What happens here?
+
+fetch() → returns a Promise (pending).
+
+If success → first .then() runs, converts response to JSON.
+
+Second .then() → works with that JSON object.
+
+If something fails → .catch() runs.
+
+.finally() always runs (cleanup, loading spinner stop, etc.).
+
+
+🔹 What Is a Callback?
+
+👉 A callback is just a function passed as an argument to another 
+function, to be executed later.
+
+👉 JavaScript uses callbacks to handle asynchronous operations 
+— tasks that take time (like API calls, timers, or file reading).
+
+
+🔹 Example 1: Simple Callback
+
+function greet(name) {
+  console.log("Hello, " + name);
+}
+
+function userInput(callback) {
+  let name = "Denny";
+  callback(name); // calling the passed function
+}
+
+userInput(greet);
+
+🔹 Example 2: Callback with Delay (Async Simulation)
+
+function fetchData(callback) {
+  console.log("Fetching data...");
+
+  setTimeout(() => {
+    console.log("Data received!");
+    callback();
+  }, 2000);
+}
+
+fetchData(() => {
+  console.log("Processing data now...");
+});
+
+Output:
+
+Fetching data...
+(2-second pause)
+Data received!
+Processing data now...
+
+
+Async and Await 
+
+🔹 What is async?
+
+If you put async before a function, it automatically returns a Promise.
+
+async function sayHello() {
+  return "Hello Denny!";
+}
+
+sayHello().then(msg => console.log(msg));
+
+🔹 What is await?
+
+await tells JavaScript to wait for a Promise to finish before continuing.
+It can only be used inside an async function.
+
+function fetchData() {
+  return new Promise((resolve) => {
+    setTimeout(() => resolve("Data fetched successfully!"), 2000);
+  });
+}
+
+async function getData() {
+  console.log("Start fetching...");
+  let result = await fetchData(); // waits here
+  console.log(result);
+  console.log("All done!");
+}
+
+getData();
+
+Output:
+
+Start fetching...
+(2-second pause)
+Data fetched successfully!
+All done!
+
+
+| Concept     | Meaning                                                | Example                                   |
+| ------------| ------------------------------------------------------ | ----------------------------------------- |
+| Callback    | Function passed into another function to run later     | `setTimeout(() => {...}, 1000)`           |
+| Promise     | Object that represents future value (success or error) | `new Promise((resolve, reject) => {...})` |
+| async/await | Cleaner way to write asynchronous code using promises  | `let result = await fetchData();`         |

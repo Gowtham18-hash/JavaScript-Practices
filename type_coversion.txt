@@ -1,0 +1,12 @@
+conversion of datatype into another
+
+-->javascipt automatically converts its type of data is called implicit type conovertion 
+-->manual conversion is called explicit type conversion
+
+String to number -->num.parseInt(str) , Number(str)
+Number to string -->num.toString() , String(num)
+to Boolean
+    Boolean(1);
+    Boolean(0);
+    Boolean("5");
+

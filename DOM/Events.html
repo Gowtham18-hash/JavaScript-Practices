@@ -1,0 +1,15 @@
+ <html>
+    <ul id="menu">
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+    </ul>
+ </html>
+
+    <script>
+        document.getElementById('menu').addEventListener('click',(event)=>{
+        if (event.target.tagName === 'LI') {
+            console.log('You clicked on:', event.target.textContent);
+        }
+    });
+    </script>
